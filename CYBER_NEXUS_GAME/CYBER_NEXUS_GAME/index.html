@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <meta name="theme-color" content="#050712" />
+  <title>CYBER NEXUS: Last Signal</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;600;700;800;900&family=Rajdhani:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main id="game-shell">
+    <canvas id="game" aria-label="Cyber Nexus game canvas"></canvas>
+    <div class="vignette"></div>
+    <header class="topbar">
+      <div class="brand"><span class="brand-mark">✦</span><div><b>CYBER NEXUS</b><small>LAST SIGNAL // SECTOR 09</small></div></div>
+      <div class="top-actions"><span class="live-dot"></span><span id="system-state">SYSTEM ONLINE</span><button id="sound-btn" class="icon-btn" title="Toggle sound">♫</button></div>
+    </header>
+    <section id="hud" class="hud hidden">
+      <div class="hud-left">
+        <div class="hud-card"><small>MISSION</small><strong id="mission-name">THE BREACH</strong></div>
+        <div class="hud-card"><small>SCORE</small><strong id="score">000000</strong></div>
+        <div class="hud-card"><small>WAVE</small><strong id="wave">01 / 05</strong></div>
+      </div>
+      <div class="hud-right">
+        <div class="meter"><div class="meter-label"><span>SHIELD</span><b id="shield-value">100%</b></div><div class="meter-track"><i id="shield-bar"></i></div></div>
+        <div class="meter energy"><div class="meter-label"><span>ENERGY</span><b id="energy-value">100%</b></div><div class="meter-track"><i id="energy-bar"></i></div></div>
+      </div>
+    </section>
+    <section id="overlay" class="overlay">
+      <div class="panel">
+        <div class="eyebrow"><span></span> INCOMING TRANSMISSION <span></span></div>
+        <h1>CYBER<br><em>NEXUS</em></h1>
+        <p class="subtitle">THE LAST SIGNAL</p>
+        <div class="rule"></div>
+        <p class="intro">A rogue intelligence has seized the orbital network. Pilot the last defense craft, break through five hostile waves, and restore the signal.</p>
+        <div class="feature-row"><span>✧ 5 WAVES</span><span>✧ BOSS ENCOUNTER</span><span>✧ SURVIVAL PROTOCOL</span></div>
+        <button id="start-btn" class="primary-btn">INITIALIZE MISSION <span>↗</span></button>
+        <div class="controls"><div><b>MOVE</b><span>W A S D / ARROWS</span></div><div><b>AIM</b><span>MOUSE</span></div><div><b>FIRE</b><span>CLICK / SPACE</span></div><div><b>DASH</b><span>SHIFT</span></div></div>
+        <small class="footnote">BEST EXPERIENCED ON DESKTOP · AUDIO OPTIONAL</small>
+      </div>
+    </section>
+    <section id="end-screen" class="overlay hidden">
+      <div class="panel end-panel">
+        <div class="eyebrow"><span></span> MISSION REPORT <span></span></div>
+        <h2 id="end-title">SIGNAL RESTORED</h2>
+        <p id="end-copy">The sector is secure.</p>
+        <div class="result-grid"><div><small>FINAL SCORE</small><b id="final-score">000000</b></div><div><small>HOSTILES CLEARED</small><b id="final-kills">00</b></div></div>
+        <button id="retry-btn" class="primary-btn">REDEPLOY <span>↗</span></button>
+      </div>
+    </section>
+    <div id="toast" class="toast"></div>
+    <div class="mobile-help">Touch and drag to move · Tap to fire</div>
+  </main>
+  <script src="game.js"></script>
+</body>
+</html>
